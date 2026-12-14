@@ -1,0 +1,96 @@
+{
+  "_huongDan": "Sửa file này để cập nhật kho. drive: link thư mục Drive của khoa (để trống thì dùng link kho gốc). courses: danh sách học phần, mỗi học phần có name, drive và reviews. Mỗi review có author (có thể ghi Ẩn danh), term (khóa/kỳ) và text.",
+  "groups": [
+    {
+      "id": "chung",
+      "name": "Học phần chung"
+    },
+    {
+      "id": "nn",
+      "name": "Ngôn ngữ và văn hoá"
+    }
+  ],
+  "faculties": [
+    {
+      "id": "hoc-phan-chung",
+      "name": "Học phần chung",
+      "group": "chung",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "a-rap",
+      "name": "Ngôn ngữ và văn hoá Ả rập",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "anh",
+      "name": "Ngôn ngữ và văn hoá Anh",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "dong-nam-a",
+      "name": "Ngôn ngữ và văn hoá Đông Nam Á",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "duc",
+      "name": "Ngôn ngữ và văn hoá Đức",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "han-quoc",
+      "name": "Ngôn ngữ và văn hoá Hàn Quốc",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "nga",
+      "name": "Ngôn ngữ và văn hoá Nga",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "nhat-ban",
+      "name": "Ngôn ngữ và văn hoá Nhật Bản",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "phap",
+      "name": "Ngôn ngữ và văn hoá Pháp",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    },
+    {
+      "id": "trung-quoc",
+      "name": "Ngôn ngữ và văn hoá Trung Quốc",
+      "group": "nn",
+      "drive": "",
+      "courses": []
+    }
+  ],
+  "_viDuHocPhan": {
+    "name": "Tên học phần",
+    "drive": "https://drive.google.com/...",
+    "reviews": [
+      {
+        "author": "Ẩn danh",
+        "term": "K57",
+        "text": "Nội dung review"
+      }
+    ]
+  }
+}

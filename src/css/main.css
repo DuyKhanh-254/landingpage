@@ -55,9 +55,15 @@ body {
 }
 
 img { display: block; max-width: 100%; height: auto; }
+::selection { background: #cfe0f8; color: var(--navy); }
+.on-dark ::selection, .hero ::selection { background: var(--sky); color: var(--navy); }
+html { accent-color: var(--blue); }
+input { caret-color: var(--blue); }
+a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.2; margin: 0; }
-h2, h3 { text-wrap: balance; }
+h2, h3, h4 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
 p { margin: 0; }
 
 :focus-visible {
@@ -106,7 +112,7 @@ p { margin: 0; }
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.93);
   -webkit-backdrop-filter: blur(14px) saturate(1.4);
   backdrop-filter: blur(14px) saturate(1.4);
   box-shadow: 0 1px 0 rgba(5, 44, 108, 0.08);
@@ -273,9 +279,9 @@ p { margin: 0; }
   text-decoration: none;
   white-space: nowrap;
   transition: background-color 0.3s, color 0.3s, border-color 0.3s;
-  will-change: transform;
 }
 .btn > span { display: block; pointer-events: none; }
+.has-cursor .btn[data-magnetic] { will-change: transform; }
 .btn--light { background: var(--white); color: var(--navy); }
 .btn--light:hover { background: var(--mist); }
 .btn--ghost {
@@ -390,18 +396,6 @@ p { margin: 0; }
 }
 
 /* ============================================================
-   Stubs (sections built after Home approval)
-   ============================================================ */
-.stub {
-  min-height: 70vh;
-  padding: 7rem 0;
-  background: var(--white);
-}
-.stub:nth-of-type(even) { background: var(--mist); }
-.stub--navy, .stub--navy:nth-of-type(even) { background: var(--navy); color: var(--white); }
-.stub h2 { font-size: var(--step-4); max-width: 18ch; }
-
-/* ============================================================
    Custom cursor (fine pointers only, enabled by JS)
    ============================================================ */
 .cursor { display: none; }
@@ -413,20 +407,12 @@ p { margin: 0; }
   z-index: 300;
   pointer-events: none;
 }
-.cursor__dot,
 .cursor__ring {
   position: fixed;
   top: 0;
   left: 0;
   border-radius: 50%;
   will-change: transform;
-}
-.cursor__dot {
-  width: 6px;
-  height: 6px;
-  margin: -3px 0 0 -3px;
-  background: var(--white);
-  mix-blend-mode: difference;
 }
 .cursor__ring {
   width: 34px;
@@ -449,11 +435,11 @@ p { margin: 0; }
    Reduced motion
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+  html { scroll-behavior: auto; }
+  .folder:hover,
+  .form-btn:hover,
+  .nav__brand { transform: none !important; }
+  .toast { transition: opacity 0.2s; transform: translate(-50%, 0); }
 }
 
 /* Hide the hero until the intro runs (JS + motion only). Safety reveal after 2.5s. */

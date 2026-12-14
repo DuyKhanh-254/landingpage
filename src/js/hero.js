@@ -2,7 +2,7 @@ import { gsap } from 'gsap';
 import { SplitText } from 'gsap/SplitText';
 
 /** Opening sequence, under 1.5s: the logo page turns open, the slogan rises word by word. */
-export async function initHero({ reduceMotion }) {
+export function initHero({ reduceMotion }) {
   const root = document.querySelector('.hero');
   const sheet = root.querySelector('[data-hero-sheet]');
   const title = root.querySelector('[data-hero-title]');
@@ -13,9 +13,7 @@ export async function initHero({ reduceMotion }) {
     return;
   }
 
-  // split once fonts are in (or give up waiting after 350ms so the intro stays fast)
-  await Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 350))]);
-
+  // words-only split does not depend on line breaks, so no need to wait for fonts
   const split = SplitText.create(title, {
     type: 'words',
     wordsClass: 'word',

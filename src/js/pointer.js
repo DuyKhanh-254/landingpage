@@ -6,15 +6,11 @@ export function initPointer() {
 
   /* custom cursor */
   const cursor = document.querySelector('[data-cursor]');
-  const dot = cursor.querySelector('.cursor__dot');
   const ring = cursor.querySelector('.cursor__ring');
-  const dotX = gsap.quickSetter(dot, 'x', 'px');
-  const dotY = gsap.quickSetter(dot, 'y', 'px');
   const ringX = gsap.quickTo(ring, 'x', { duration: 0.35, ease: 'power3.out' });
   const ringY = gsap.quickTo(ring, 'y', { duration: 0.35, ease: 'power3.out' });
 
   window.addEventListener('pointermove', (e) => {
-    dotX(e.clientX); dotY(e.clientY);
     ringX(e.clientX); ringY(e.clientY);
     cursor.classList.remove('is-hidden');
   }, { passive: true });

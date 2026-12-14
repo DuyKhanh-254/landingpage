@@ -139,9 +139,17 @@ export function initPages(canvas, { reduceMotion, finePointer }) {
   }
 
   let rt;
+  let lastW = window.innerWidth;
   window.addEventListener('resize', () => {
     clearTimeout(rt);
-    rt = setTimeout(() => { resize(); if (reduceMotion) step(); }, 150);
+    rt = setTimeout(() => {
+      // mobile URL bars change only the height: keep the pages, just resize the canvas
+      const widthChanged = window.innerWidth !== lastW;
+      lastW = window.innerWidth;
+      if (widthChanged) resize();
+      else { const keep = pages; resize(); pages = keep; }
+      if (reduceMotion) step();
+    }, 150);
   });
 
   if (finePointer && !reduceMotion) {

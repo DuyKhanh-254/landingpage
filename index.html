@@ -7,7 +7,7 @@
   <meta name="description" content="Nơi những trải nghiệm học tập được sẻ chia, lưu giữ và tiếp nối qua các thế hệ sinh viên ULIS" />
   <meta name="theme-color" content="#052C6C" />
   <link rel="icon" type="image/png" href="/img/logo.png" />
-  <link rel="preload" as="image" href="/img/logo.png" />
+  <link rel="preload" as="image" href="/img/logo.webp" type="image/webp" />
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -17,7 +17,7 @@
   <header class="nav" data-nav>
     <div class="nav__inner">
       <a class="nav__brand" href="#home" aria-label="ULIS LEGACY, về đầu trang">
-        <img src="/img/logo.png" alt="" width="498" height="259" />
+        <img src="/img/logo.webp" alt="" width="498" height="259" />
       </a>
 
       <nav class="nav__links" aria-label="Mục chính">
@@ -62,7 +62,7 @@
 
       <div class="hero__inner">
         <div class="hero__sheet" data-hero-sheet>
-          <img src="/img/logo.png" alt="ULIS LEGACY" width="498" height="259" fetchpriority="high" />
+          <img src="/img/logo.webp" alt="ULIS LEGACY" width="498" height="259" fetchpriority="high" />
         </div>
 
         <h1 class="hero__title" id="hero-title" data-hero-title>
@@ -70,7 +70,7 @@
           <span class="hero__line">their head start.<span aria-hidden="true">”</span></span>
         </h1>
 
-        <p class="hero__lede" data-hero-fade>
+        <p class="hero__lede">
           Nơi những trải nghiệm học tập được sẻ chia, lưu giữ và tiếp nối qua các thế hệ sinh viên ULIS
         </p>
 
@@ -81,16 +81,296 @@
       </div>
     </section>
 
-    <!-- Các mục sau đang được dựng (bản duyệt Home) -->
-    <section class="stub" id="about" data-section="about"><div class="wrap"><h2>About Us</h2></div></section>
-    <section class="stub stub--navy" id="dong-gop" data-section="dong-gop"><div class="wrap"><h2>Đóng góp - Chia sẻ từ ULISERS</h2></div></section>
-    <section class="stub" id="kho-tai-lieu" data-section="kho-tai-lieu"><div class="wrap"><h2>Trải nghiệm (Kho tài liệu học tập)</h2></div></section>
-    <section class="stub" id="faq" data-section="faq"><div class="wrap"><h2>FAQ - Câu hỏi thường gặp</h2></div></section>
-    <section class="stub" id="y-kien" data-section="y-kien"><div class="wrap"><h2>Ý kiến trải nghiệm sử dụng ULIS LEGACY</h2></div></section>
-    <section class="stub stub--navy" id="lien-he" data-section="lien-he"><div class="wrap"><h2>Liên hệ (Contact)</h2></div></section>
+    <!-- flight line: one thin path from the hero bird down to the farewell bird (desktop) -->
+    <svg class="flight" aria-hidden="true" data-flight><path data-flight-path /><circle r="3.5" data-flight-head /></svg>
+
+    <!-- ============ 2. ABOUT US ============ -->
+    <section class="about" id="about" data-section="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <h2 class="section-title" id="about-title">About Us</h2>
+        <p class="about__statement" data-scroll-light>
+          ULIS LEGACY là nền tảng chia sẻ tài liệu và kinh nghiệm học tập giữa các thế hệ sinh viên ULIS, giúp tập trung hóa nguồn tài liệu và thuận tiện tra cứu.
+        </p>
+      </div>
+
+      <div class="wrap survey" data-survey>
+        <h3 class="survey__title">Kết quả khảo sát sinh viên</h3>
+        <ul class="survey__rows">
+          <li class="survey__row" style="--v: 0.82">
+            <span class="survey__num"><span data-count="82">82</span>%</span>
+            <span class="survey__label">Khó khăn khi tìm tài liệu</span>
+            <svg class="survey__bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="survey__track" width="100" height="10" />
+              <rect class="survey__fill" width="82" height="10" data-bar />
+            </svg>
+          </li>
+          <li class="survey__row" style="--v: 0.91">
+            <span class="survey__num"><span data-count="91">91</span>%</span>
+            <span class="survey__label">Mong muốn kho tài liệu tập trung</span>
+            <svg class="survey__bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="survey__track" width="100" height="10" />
+              <rect class="survey__fill" width="91" height="10" data-bar />
+            </svg>
+          </li>
+          <li class="survey__row" style="--v: 0.88">
+            <span class="survey__num"><span data-count="88">88</span>%</span>
+            <span class="survey__label">Quan tâm kinh nghiệm học tập</span>
+            <svg class="survey__bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+              <rect class="survey__track" width="100" height="10" />
+              <rect class="survey__fill" width="88" height="10" data-bar />
+            </svg>
+          </li>
+        </ul>
+        <div class="survey__scale" aria-hidden="true"><span>0</span><span>50</span><span>100%</span></div>
+      </div>
+
+      <div class="wrap reason">
+        <h3 class="reason__title">Lí do ULIS LEGACY ra đời?</h3>
+        <p class="reason__body">
+          Sau khi tiến hành khảo sát và tìm hiểu nhu cầu thực tế của sinh viên, nhóm nhận thấy nhiều bạn mong muốn có một nền tảng tổng hợp tài liệu học tập, review học phần, đề cương và kinh nghiệm ôn tập từ các sinh viên đi trước. Từ đó, nhóm xây dựng <strong>ULIS LEGACY</strong> với mục tiêu tạo ra một nguồn học liệu tập trung, khoa học và dễ tiếp cận, giúp sinh viên tiết kiệm thời gian tìm kiếm, đồng thời tăng cường sự kết nối và hỗ trợ giữa các thế hệ sinh viên.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ VIDEO + LỢI ÍCH ============ -->
+    <section class="benefits" id="loi-ich" data-section="about" aria-labelledby="benefits-title">
+      <div class="wrap benefits__grid">
+        <div class="benefits__media">
+          <div class="video" data-video>
+            <div class="video__placeholder">
+              <svg class="video__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" /><path d="M20 16.5v15l12-7.5z" /></svg>
+              <p class="video__label">Video quảng bá</p>
+              <p class="video__soon">Sắp cập nhật</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefits__body">
+          <h2 class="section-title" id="benefits-title">Lợi ích khi sử dụng ULIS LEGACY.</h2>
+          <ul class="benefits__list">
+            <li class="benefit" data-benefit>
+              <h3 class="benefit__who">Đối với sinh viên:</h3>
+              <p>Dễ dàng tiếp cận nguồn tài liệu học tập được tổng hợp và phân loại theo khoa, học phần; tiết kiệm thời gian tìm kiếm, tham khảo review và kinh nghiệm từ các thế hệ sinh viên đi trước để chủ động lựa chọn phương pháp học tập phù hợp.</p>
+            </li>
+            <li class="benefit" data-benefit>
+              <h3 class="benefit__who">Đối với người đóng góp:</h3>
+              <p>Có cơ hội chia sẻ kiến thức, kinh nghiệm và những tài liệu hữu ích đã tích lũy trong quá trình học tập; lưu giữ những kinh nghiệm cá nhân, đồng thời lan tỏa giá trị và hỗ trợ các thế hệ sinh viên tiếp theo.</p>
+            </li>
+            <li class="benefit" data-benefit>
+              <h3 class="benefit__who">Đối với cộng đồng ULIS:</h3>
+              <p>Hình thành nguồn học liệu chung có tính kế thừa, thúc đẩy tinh thần chia sẻ và hỗ trợ lẫn nhau, tăng cường kết nối giữa sinh viên các khóa và góp phần xây dựng cộng đồng học tập tích cực.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ĐÓNG GÓP ============ -->
+    <section class="contribute on-dark" id="dong-gop" data-section="dong-gop" aria-labelledby="contribute-title">
+      <div class="wrap contribute__top">
+        <div class="contribute__card">
+          <h2 class="contribute__title" id="contribute-title">Đóng góp - Chia sẻ từ ULISERS</h2>
+          <div class="contribute__actions">
+            <button class="form-btn" type="button" data-form="review"><span aria-hidden="true">⭐</span> Viết review học phần</button>
+            <button class="form-btn" type="button" data-form="documents"><span aria-hidden="true">📄</span> Gửi tài liệu học tập</button>
+            <button class="form-btn" type="button" data-form="seniorTips"><span aria-hidden="true">💡</span> Chia sẻ từ sinh viên khóa trước</button>
+          </div>
+        </div>
+
+        <div class="contribute__call">
+          <p class="contribute__lede">Mỗi trải nghiệm đều có giá trị. Hãy cùng đóng góp tài liệu, review học phần và những bí quyết học tập hữu ích để giúp cộng đồng ULISers học tập hiệu quả hơn!</p>
+        </div>
+      </div>
+
+      <div class="wrap give">
+        <h3 class="give__title">Bạn có thể đóng góp những gì ?</h3>
+        <ul class="give__grid">
+          <li class="give-card" data-tilt>
+            <div class="give-card__inner">
+              <h4>Đề cương và tài liệu học tập liên quan</h4>
+              <p>Đề cương học phần, slide bài giảng, giáo trình hay thậm chí là phần ghi chép tổng hợp của chính bạn</p>
+            </div>
+          </li>
+          <li class="give-card" data-tilt>
+            <div class="give-card__inner">
+              <h4>Bài tập và tài liệu ôn tập</h4>
+              <p>Có thể là đề thi tham khảo, bộ quizz trắc nghiệm, các bài tập khác liên quan kèm theo đáp án</p>
+            </div>
+          </li>
+          <li class="give-card" data-tilt>
+            <div class="give-card__inner">
+              <h4>Review học phần</h4>
+              <p>Nội dung môn học, khối lượng bài tập, đánh giá học phần, mức độ khó và những điều nên chuẩn bị trước khi đăng kí</p>
+            </div>
+          </li>
+          <li class="give-card" data-tilt>
+            <div class="give-card__inner">
+              <h4>Phương pháp và kinh nghiệm học tập</h4>
+              <p>Cách học các môn học sao cho hiệu quả, chia sẻ kinh nghiệm đăng kí học phần và ôn thi</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="rules" id="luu-y" data-section="dong-gop" aria-label="Lưu ý và quy trình kiểm duyệt">
+      <div class="wrap rules__grid">
+        <div class="rules__notes">
+          <h3 class="rules__title">Một số lưu ý về nguồn gốc, bản quyền và thông tin cá nhân</h3>
+          <ul class="notes">
+            <li>Vui lòng không gửi tài liệu vi phạm bản quyền, giáo trình bị hạn chế sao chép hoặc đề thi đang trong thời gian bảo mật</li>
+            <li>Không đưa thông tin cá nhân (số điện thoại, tài khoản, mật khẩu, thông tin của người khác) vào nội dung gửi</li>
+            <li>Nếu chọn ẩn danh, tên bạn sẽ không được hiển thị công khai. Thông tin trong form chỉ dùng cho việc vận hành dự án</li>
+            <li>Khi review học phần hoặc giảng viên, hãy chia sẻ trung thực, tôn trọng và mang tính xây dựng</li>
+            <li>Chỉ gửi thông tin do chính bạn biên soạn hoặc tài liệu có sẵn được phép chia sẻ. Nếu tham khảo từ nguồn khác, vui lòng ghi rõ nguồn</li>
+          </ul>
+        </div>
+
+        <div class="rules__process">
+          <h3 class="rules__title">Quy trình kiểm duyệt:</h3>
+          <p class="rules__text">Mọi nội dung đóng góp, nhóm chúng mình sẽ kiểm duyệt trước khi đăng tải. Chúng mình sẽ rà soát tính phù hợp về nguồn gốc, bản quyền, tài liệu trùng lặp, rồi phân loại theo nhóm ngôn ngữ và học phần. Quá trình này có thể mất khoảng 2-3 ngày làm việc. Nếu cần chỉnh sửa hoặc bổ sung, chúng mình sẽ liên hệ qua email hoặc số điện thoại.</p>
+
+          <div class="timeline" data-timeline>
+            <svg class="timeline__line" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 10 100"><line x1="5" y1="0" x2="5" y2="100" class="timeline__track" /><line x1="5" y1="0" x2="5" y2="100" class="timeline__fill" data-timeline-fill /></svg>
+            <ol class="timeline__steps">
+              <li class="step" data-step><span class="step__dot" aria-hidden="true"></span><span class="step__text">Gửi biểu mẫu</span></li>
+              <li class="step" data-step><span class="step__dot" aria-hidden="true"></span><span class="step__text">Rà soát nguồn gốc, bản quyền, tài liệu trùng lặp</span></li>
+              <li class="step" data-step><span class="step__dot" aria-hidden="true"></span><span class="step__text">Phân loại theo nhóm ngôn ngữ và học phần</span></li>
+              <li class="step" data-step><span class="step__dot" aria-hidden="true"></span><span class="step__text">Đăng tải</span></li>
+            </ol>
+            <p class="timeline__span" data-step><span>Khoảng 2-3 ngày làm việc</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KHO TÀI LIỆU ============ -->
+    <section class="kho" id="kho-tai-lieu" data-section="kho-tai-lieu" aria-labelledby="kho-title">
+      <div class="wrap">
+        <div class="kho__head">
+          <h2 class="section-title" id="kho-title">Trải nghiệm (Kho tài liệu học tập)</h2>
+          <a class="btn btn--navy" data-drive-root href="https://drive.google.com/drive/folders/1ph9OYH1RlrbttNdUjLYpH5EeCxFTJxhA" target="_blank" rel="noopener"><span>Mở kho tài liệu trên Drive</span></a>
+        </div>
+
+        <div class="kho__tools">
+          <div class="search">
+            <label class="visually-hidden" for="kho-search">Tìm khoa hoặc học phần</label>
+            <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+            <input class="search__input" id="kho-search" type="search" placeholder="Tìm khoa hoặc học phần" autocomplete="off" data-kho-search />
+          </div>
+          <div class="chips" role="group" aria-label="Lọc theo nhóm" data-kho-filters></div>
+        </div>
+
+        <p class="visually-hidden" aria-live="polite" data-kho-count></p>
+        <ul class="kho__grid" data-kho-grid></ul>
+        <p class="kho__empty" hidden data-kho-empty>Không có khoa hoặc học phần nào khớp với từ khóa này. Hãy thử từ khóa khác.</p>
+      </div>
+
+      <dialog class="faculty" aria-labelledby="faculty-title" data-faculty>
+        <div class="faculty__sheet">
+          <div class="faculty__head">
+            <h3 class="faculty__title" id="faculty-title" data-faculty-title></h3>
+            <button class="faculty__close" type="button" aria-label="Đóng" data-faculty-close>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            </button>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Nội dung của khoa">
+            <button class="tab" role="tab" id="tab-docs" aria-controls="panel-docs" aria-selected="true" type="button">Tài liệu</button>
+            <button class="tab" role="tab" id="tab-reviews" aria-controls="panel-reviews" aria-selected="false" tabindex="-1" type="button">Review học phần</button>
+            <span class="tabs__ink" aria-hidden="true" data-tabs-ink></span>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-docs" aria-labelledby="tab-docs" tabindex="0" data-panel-docs></div>
+          <div class="panel" role="tabpanel" id="panel-reviews" aria-labelledby="tab-reviews" tabindex="0" hidden data-panel-reviews></div>
+        </div>
+      </dialog>
+    </section>
+
+    <!-- ============ 4. FAQ ============ -->
+    <section class="faq" id="faq" data-section="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <h2 class="section-title faq__heading" id="faq-title">FAQ - Câu hỏi thường gặp</h2>
+        <div class="faq__list" data-faq>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-1" id="qa-1-q">Ai có thể sử dụng ULIS LEGACY?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-1" role="region" aria-labelledby="qa-1-q" hidden><p>Tất cả sinh viên ULIS đều có thể sử dụng.</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-2" id="qa-2-q">Làm thế nào để tìm tài liệu?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-2" role="region" aria-labelledby="qa-2-q" hidden><p>Chọn mục <a href="#kho-tai-lieu"><strong>Kho tài liệu học tập</strong></a> → chọn khoa/ngành và học phần cần tìm → nhấn vào link Google Drive để xem hoặc tải tài liệu.</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-3" id="qa-3-q">Làm thế nào để xem review học phần?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-3" role="region" aria-labelledby="qa-3-q" hidden><p>Chọn mục <a href="#kho-tai-lieu"><strong>Kho tài liệu học tập</strong></a> → <strong>Review học phần</strong> → tìm học phần muốn xem để tham khảo đánh giá và kinh nghiệm từ các khóa trước.</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-4" id="qa-4-q">Làm thế nào để đóng góp tài liệu và kinh nghiệm học tập?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-4" role="region" aria-labelledby="qa-4-q" hidden><p>Chọn mục <a href="#dong-gop"><strong>Đóng góp - Chia sẻ từ ULISERS</strong></a> → điền biểu mẫu, đính kèm link tài liệu hoặc chia sẻ kinh nghiệm học tập → gửi biểu mẫu.</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-5" id="qa-5-q">Tài liệu gửi lên có được đăng ngay không?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-5" role="region" aria-labelledby="qa-5-q" hidden><p>Không nha. Tất cả các nội dung được gửi đều cần được kiểm duyệt trước khi đăng tải lên website để đảm bảo về nguồn gốc, bản quyền nhé!</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-6" id="qa-6-q">Quy trình kiểm duyệt diễn ra như thế nào?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-6" role="region" aria-labelledby="qa-6-q" hidden><p>Chúng mình sẽ rà soát tính phù hợp về nguồn gốc, bản quyền, tài liệu trùng lặp, rồi phân loại theo nhóm ngôn ngữ và học phần. Quá trình này có thể mất khoảng 2-3 ngày làm việc. Nếu cần chỉnh sửa hoặc bổ sung, chúng mình sẽ liên hệ qua email hoặc số điện thoại bạn cung cấp.</p></div>
+          </div>
+          <div class="qa">
+            <h3><button class="qa__q" type="button" aria-expanded="false" aria-controls="qa-7" id="qa-7-q">Có thể đóng góp ẩn danh không?<span class="qa__icon" aria-hidden="true"></span></button></h3>
+            <div class="qa__a" id="qa-7" role="region" aria-labelledby="qa-7-q" hidden><p>Hoàn toàn được nha! Bạn có thể chọn đóng góp ẩn danh bằng cách tick vào mục ẩn danh trong form nhé!</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. Ý KIẾN ============ -->
+    <section class="opinion" id="y-kien" data-section="y-kien" aria-labelledby="opinion-title">
+      <div class="wrap">
+        <h2 class="section-title" id="opinion-title">Ý kiến trải nghiệm sử dụng ULIS LEGACY</h2>
+        <div class="opinion__frame" data-embed></div>
+      </div>
+    </section>
+
+    <!-- ============ 5. LIÊN HỆ ============ -->
+    <section class="contact on-dark" id="lien-he" data-section="lien-he" aria-labelledby="contact-title">
+      <div class="wrap contact__grid">
+        <div class="contact__info">
+          <h2 class="section-title" id="contact-title">Liên hệ (Contact)</h2>
+          <p class="contact__unit">Đơn vị thực hiện: Nhóm 29 – Học phần CNTT và Truyền thông, Trường Đại học Ngoại ngữ – ĐHQGHN.</p>
+          <ul class="social">
+            <li>
+              <button class="social__link" type="button" data-social="facebook">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" /></svg>
+                <span>Facebook</span>
+              </button>
+            </li>
+            <li>
+              <button class="social__link" type="button" data-social="threads">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z" /></svg>
+                <span>Threads</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact__thanks">
+          <h3 class="contact__thanks-title">Cảm ơn bạn đã tin tưởng và đồng hành cùng ULIS LEGACY!</h3>
+          <p>Dù bạn đến đây để tìm kiếm tài liệu, tích lũy kinh nghiệm hay chia sẻ những kiến thức hữu ích, sự hiện diện của bạn đều góp phần tạo nên một cộng đồng học tập kết nối và giàu giá trị. Hy vọng ULIS LEGACY sẽ luôn là người bạn đồng hành, giúp hành trình học tập của bạn thêm thuận lợi và tiếp thêm hành trang cho những thế hệ sinh viên tiếp theo.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <div class="cursor" aria-hidden="true" data-cursor><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+  <!-- farewell: the bird leaves the book -->
+  <footer class="farewell" data-farewell>
+    <div class="farewell__logo" data-farewell-logo>
+      <img class="farewell__book" src="/img/logo-book.webp" alt="ULIS LEGACY" width="498" height="259" loading="lazy" />
+      <img class="farewell__bird" src="/img/logo-bird.webp" alt="" width="179" height="170" loading="lazy" data-farewell-bird />
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <div class="cursor" aria-hidden="true" data-cursor><span class="cursor__ring"></span></div>
 
   <script type="module" src="/src/main.js"></script>
 </body>
