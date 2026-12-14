@@ -69,7 +69,7 @@ export function initFlight({ reduceMotion }) {
 
     total = path.getTotalLength();
     samples = [];
-    const N = 600;
+    const N = 240;
     for (let i = 0; i <= N; i++) {
       const l = (total * i) / N;
       samples.push([l, path.getPointAtLength(l).y]);
@@ -110,7 +110,16 @@ export function initFlight({ reduceMotion }) {
   ScrollTrigger.create({ start: 0, end: 'max', onUpdate: update });
   ScrollTrigger.addEventListener('refresh', build);
   desktop.addEventListener('change', () => ScrollTrigger.refresh());
-  new ResizeObserver(() => ScrollTrigger.refresh()).observe(main);
+  // page height changes (FAQ, filters, embeds): re-measure once things settle, never per frame
+  let settle;
+  let lastH = main.offsetHeight;
+  new ResizeObserver(() => {
+    const h = main.offsetHeight;
+    if (h === lastH) return;
+    lastH = h;
+    clearTimeout(settle);
+    settle = setTimeout(() => ScrollTrigger.refresh(), 250);
+  }).observe(main);
   build();
 }
 
