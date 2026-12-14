@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ULIS LEGACY</title>
+  <meta name="description" content="Nơi những trải nghiệm học tập được sẻ chia, lưu giữ và tiếp nối qua các thế hệ sinh viên ULIS" />
+  <meta name="theme-color" content="#052C6C" />
+  <link rel="icon" type="image/png" href="/img/logo.png" />
+  <link rel="preload" as="image" href="/img/logo.png" />
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner">
+      <a class="nav__brand" href="#home" aria-label="ULIS LEGACY, về đầu trang">
+        <img src="/img/logo.png" alt="" width="498" height="259" />
+      </a>
+
+      <nav class="nav__links" aria-label="Mục chính">
+        <ul>
+          <li><a href="#home" data-nav-link="home">Home</a></li>
+          <li><a href="#about" data-nav-link="about">About Us</a></li>
+          <li><a href="#dong-gop" data-nav-link="dong-gop">Đóng góp</a></li>
+          <li><a href="#kho-tai-lieu" data-nav-link="kho-tai-lieu">Kho tài liệu</a></li>
+          <li><a href="#faq" data-nav-link="faq">FAQ</a></li>
+          <li><a href="#y-kien" data-nav-link="y-kien">Ý kiến</a></li>
+          <li><a href="#lien-he" data-nav-link="lien-he">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="nav__toggle-label">Menu</span>
+        <span class="nav__toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+    <div class="nav__progress" aria-hidden="true"><span data-progress></span></div>
+  </header>
+
+  <!-- Mobile full-screen menu -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" hidden data-menu>
+    <nav aria-label="Mục chính (di động)">
+      <ol class="menu__list">
+        <li><a href="#home" data-nav-link="home">Home</a></li>
+        <li><a href="#about" data-nav-link="about">About Us</a></li>
+        <li><a href="#dong-gop" data-nav-link="dong-gop">Đóng góp</a></li>
+        <li><a href="#kho-tai-lieu" data-nav-link="kho-tai-lieu">Kho tài liệu</a></li>
+        <li><a href="#faq" data-nav-link="faq">FAQ</a></li>
+        <li><a href="#y-kien" data-nav-link="y-kien">Ý kiến</a></li>
+        <li><a href="#lien-he" data-nav-link="lien-he">Liên hệ</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <main id="main">
+    <!-- ============ 1. HOME ============ -->
+    <section class="hero" id="home" data-section="home" aria-labelledby="hero-title">
+      <canvas class="hero__pages" aria-hidden="true" data-pages></canvas>
+
+      <div class="hero__inner">
+        <div class="hero__sheet" data-hero-sheet>
+          <img src="/img/logo.png" alt="ULIS LEGACY" width="498" height="259" fetchpriority="high" />
+        </div>
+
+        <h1 class="hero__title" id="hero-title" data-hero-title>
+          <span class="hero__line"><span class="hero__quote" aria-hidden="true">“</span>Your experience,</span>
+          <span class="hero__line">their head start.<span aria-hidden="true">”</span></span>
+        </h1>
+
+        <p class="hero__lede" data-hero-fade>
+          Nơi những trải nghiệm học tập được sẻ chia, lưu giữ và tiếp nối qua các thế hệ sinh viên ULIS
+        </p>
+
+        <div class="hero__actions" data-hero-fade>
+          <a class="btn btn--light" href="#kho-tai-lieu" data-magnetic><span>Khám phá kho tài liệu</span></a>
+          <a class="btn btn--ghost" href="#dong-gop" data-magnetic><span>Đóng góp ngay</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Các mục sau đang được dựng (bản duyệt Home) -->
+    <section class="stub" id="about" data-section="about"><div class="wrap"><h2>About Us</h2></div></section>
+    <section class="stub stub--navy" id="dong-gop" data-section="dong-gop"><div class="wrap"><h2>Đóng góp - Chia sẻ từ ULISERS</h2></div></section>
+    <section class="stub" id="kho-tai-lieu" data-section="kho-tai-lieu"><div class="wrap"><h2>Trải nghiệm (Kho tài liệu học tập)</h2></div></section>
+    <section class="stub" id="faq" data-section="faq"><div class="wrap"><h2>FAQ - Câu hỏi thường gặp</h2></div></section>
+    <section class="stub" id="y-kien" data-section="y-kien"><div class="wrap"><h2>Ý kiến trải nghiệm sử dụng ULIS LEGACY</h2></div></section>
+    <section class="stub stub--navy" id="lien-he" data-section="lien-he"><div class="wrap"><h2>Liên hệ (Contact)</h2></div></section>
+  </main>
+
+  <div class="cursor" aria-hidden="true" data-cursor><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

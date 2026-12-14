@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-14T10:01:55.806Z",
+        "reason": "Static-HTML false positive: sizes come from clamp() custom properties; rendered-page detect reports 0 issues (hero 7.25rem vs body 1rem)."
+      }
+    ]
+  }
+}
