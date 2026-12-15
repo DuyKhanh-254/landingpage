@@ -22,7 +22,7 @@
   --step-2: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
   --step-3: clamp(1.9rem, 1.5rem + 1.6vw, 2.75rem);
   --step-4: clamp(2.4rem, 1.7rem + 3vw, 4rem);
-  --step-hero: clamp(2.9rem, 1rem + 6vw, 7.25rem);
+  --step-hero: clamp(2.6rem, 0.9rem + 5.4vw, 6.5rem);
 
   --wrap: 78rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
