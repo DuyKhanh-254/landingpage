@@ -40,6 +40,10 @@ export function initLinks() {
     }
   });
 
+  /* experience vote button: link comes from config */
+  const vote = document.querySelector('[data-experience-vote]');
+  if (vote && isLink(config.experienceVote)) vote.href = config.experienceVote;
+
   /* promo video: YouTube facade or mp4; placeholder stays when empty */
   const box = document.querySelector('[data-video]');
   const src = config.promoVideo;
