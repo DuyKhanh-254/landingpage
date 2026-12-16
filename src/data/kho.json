@@ -1,5 +1,5 @@
 {
-  "_huongDan": "Sửa file này để cập nhật kho. drive: link thư mục Drive của khoa (để trống thì dùng link kho gốc). courses: danh sách học phần, mỗi học phần có name, drive và reviews. Mỗi review có author (có thể ghi Ẩn danh), term (khóa/kỳ) và text.",
+  "_huongDan": "Sửa file này để cập nhật kho. drive: link thư mục Drive của khoa (để trống thì dùng link kho gốc). courses: danh sách học phần, mỗi học phần có name, drive và reviews. Mỗi review có author (có thể ghi Ẩn danh), term (khóa/kỳ) và text. reviewMau: review ví dụ minh hoạ, chỉ hiện ở khoa chưa có review thật; xoá mảng này khi đã có review thật. rating (1-5) là tuỳ chọn.",
   "groups": [
     {
       "id": "chung",
@@ -82,6 +82,29 @@
       "courses": []
     }
   ],
+  "reviewMau": [
+    {
+      "course": "Công nghệ thông tin và Truyền thông (FLF1007)",
+      "author": "Ẩn danh",
+      "term": "K58",
+      "rating": 5,
+      "text": "Môn nhẹ nhàng nếu bám sát bài thực hành trên lớp. Bài cuối kỳ làm theo nhóm nên chia việc sớm và chọn chủ đề mình thật sự quan tâm thì làm sẽ vui hơn nhiều."
+    },
+    {
+      "course": "Triết học Mác – Lênin",
+      "author": "Ẩn danh",
+      "term": "K57",
+      "rating": 4,
+      "text": "Lượng kiến thức khá nhiều, nên tóm tắt mỗi chương thành sơ đồ tư duy ngay sau buổi học. Đề thi bám sát đề cương ôn tập, ôn kỹ các khái niệm là đủ để qua tốt."
+    },
+    {
+      "course": "Kinh tế chính trị Mác – Lênin",
+      "author": "Ẩn danh",
+      "term": "K57",
+      "rating": 4,
+      "text": "Phần lý thuyết dễ nhầm giữa các khái niệm, hãy lấy ví dụ thực tế để nhớ. Thầy cô đánh giá cao phần tham gia phát biểu, nên chuẩn bị bài trước khi lên lớp."
+    }
+  ],
   "_viDuHocPhan": {
     "name": "Tên học phần",
     "drive": "https://drive.google.com/...",
@@ -89,6 +112,7 @@
       {
         "author": "Ẩn danh",
         "term": "K57",
+        "rating": 5,
         "text": "Nội dung review"
       }
     ]

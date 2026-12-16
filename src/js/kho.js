@@ -137,10 +137,19 @@ export function initKho({ reduceMotion }) {
         ? `<ul class="courses">${f.courses.map((c) => `<li class="course"><span class="course__name">${esc(c.name)}</span>${isLink(c.drive) ? `<a href="${esc(c.drive)}" target="_blank" rel="noopener">Xem tài liệu<span class="visually-hidden"> ${esc(c.name)}</span></a>` : '<span class="folder__meta">Sắp cập nhật</span>'}</li>`).join('')}</ul>`
         : soon('Danh sách học phần')}`;
 
-    const list = f.courses.flatMap((c) => (c.reviews || []).map((r) => ({ ...r, course: c.name })));
+    const real = f.courses.flatMap((c) => (c.reviews || []).map((r) => ({ ...r, course: c.name })));
+    const sample = !real.length && (data.reviewMau || []).length > 0;
+    const list = real.length ? real : data.reviewMau || [];
+    const stars = (n) => {
+      const v = Math.max(0, Math.min(5, Math.round(n || 0)));
+      return v ? `<span class="review__stars" role="img" aria-label="${v} trên 5 sao">${'★'.repeat(v)}<span class="review__stars-off">${'★'.repeat(5 - v)}</span></span>` : '';
+    };
+    const writeBtn = `<button class="form-btn" type="button" data-form="review"><span aria-hidden="true">⭐</span> Viết review học phần</button>`;
     reviews.innerHTML = list.length
-      ? list.map((r) => `<article class="review"><p class="review__course">${esc(r.course)}</p><p class="review__meta">${esc(r.author || 'Ẩn danh')}${r.term ? `, ${esc(r.term)}` : ''}</p><p>${esc(r.text)}</p></article>`).join('')
-      : soon('', `<br><button class="form-btn" type="button" data-form="review"><span aria-hidden="true">⭐</span> Viết review học phần</button>`);
+      ? `${sample ? '<p class="review__note">Ví dụ minh hoạ. Review thật của khoa này sắp cập nhật.</p>' : ''}
+        ${list.map((r) => `<article class="review"><div class="review__top"><p class="review__course">${esc(r.course)}</p>${stars(r.rating)}</div><p class="review__meta">${esc(r.author || 'Ẩn danh')}${r.term ? `, ${esc(r.term)}` : ''}</p><p class="review__text">${esc(r.text)}</p></article>`).join('')}
+        <div class="review__cta">${writeBtn}</div>`
+      : soon('', `<br>${writeBtn}`);
     reviews.querySelectorAll('[data-form]').forEach((b) => b.addEventListener('click', () => openForm(b.dataset.form)));
   }
 
