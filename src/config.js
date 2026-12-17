@@ -4,7 +4,7 @@
  */
 export const config = {
   // Video quảng bá: link YouTube (https://www.youtube.com/watch?v=...) hoặc file .mp4 đặt trong /public
-  promoVideo: '',
+  promoVideo: './video.mp4',
 
   // Google Form cho ba nút đóng góp
   forms: {
